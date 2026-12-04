@@ -342,7 +342,7 @@ public class ArchivEntryTest {
     /**
      * Here we want to know if we can read a class as resource from the
      * archive. Because commons-logging is no longer used we now use a class
-     * from commons-lang where we can be sure that it is in the local Maven
+     * from commons-lang3 where we can be sure that it is in the local Maven
      * repository.
      *
      * @throws URISyntaxException in case of a wrong URI
@@ -350,7 +350,7 @@ public class ArchivEntryTest {
      */
     @Test
     public void testArchivEntry() throws URISyntaxException, IOException {
-        File jarFile = new File(mavenRepositoryDir, "org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar");
+        File jarFile = new File(mavenRepositoryDir, "org/apache/commons/commons-lang3/3.22.0/commons-lang3-3.22.0.jar");
         String resource = "org/apache/commons/lang3/StringUtils.class";
         ArchivEntry entry = getArchivEntry(jarFile, resource);
         LOG.info("entry=" + entry + ", size=" + entry.getSize());
